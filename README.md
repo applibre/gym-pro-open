@@ -4,7 +4,7 @@ App de entrenamiento gratuita, sin cuentas y sin servidores. Respondes diez
 preguntas y te genera una rutina y unos objetivos de nutrición a tu medida.
 Después registras cada serie: pesos, repeticiones, descansos, progresión y récords.
 
-**Pruébala aquí → <https://rabernardo.github.io/gym-pro-open/>**
+**Pruébala aquí → <https://applibre.github.io/gym-pro-open/>**
 
 Funciona en el móvil como una app: ábrela en el navegador, "Añadir a pantalla de
 inicio", y a partir de ahí funciona **sin internet**.
